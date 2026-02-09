@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        
+       nav {
+    background-color: #333;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+        
+        .image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 300px); 
+    justify-content: center;                 
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-box {
+    width: 300px;     
+    height: 200px;    
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #eee;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;   
+}
+.video-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.video-box {
+    width: 400px;
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.description-box {
+    width: 400px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+
+
+
+        
+        .info {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .address, .notes {
+            width: 50%;
+            padding: 15px;
+            background-color: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #00bfff;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+   
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    
+    <div class="image-grid">
+        <img src="pic1.jpeg" alt="Image 1">
+        <img src="pic2.jpeg" alt="Image 2">
+        <img src="pic3.jpeg" alt="Image 3">
+    </div>
+
+    <div class="video-section">
+    <div class="video-box">
+        <video controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="description-box">
+        <h3>Description</h3>
+        <p>
+            This video explains the topic in a simple and clear way.
+            You can write any description, notes, or explanation here.
+            This section is useful for details related to the video.
+        </p>
+    </div>
+</div>
+
+    <div class="info">
+        <div class="address">
+            <h3>Address</h3>
+            <p>
+                123 Main Street<br>
+                Mumbai<br>
+                India - 110001
+            </p>
+        </div>
+
+        <div class="notes">
+            <h3>Notes</h3>
+            <p>
+                working with html 5
+            </p>
+        </div>
+    </div>
+
+    
+    <footer>
+        <p>
+        <a href="https://www.google.com" target="_blank">Google</a> |
+        <a href="https://www.youtube.com" target="_blank">YouTube</a> |
+        <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+        </p>
+    </footer>
+
+</body>
+</html>

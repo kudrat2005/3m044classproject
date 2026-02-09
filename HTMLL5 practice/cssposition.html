@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #rel{
+            border:3px solid blue;
+            width:200px;
+            height:200px;
+            position:relative;
+        }
+        #abs{
+             position:absolute;
+             right:40px;
+             bottom:40px;
+        }
+        /* #abs1{
+            position:absolute;
+            top-right:30px;
+        } */
+        #abs:hover{
+            position:absolute;
+            
+        }
+        #div1{
+            background-color: blue;
+            height:100vh;
+            width:100%;
+            /* position:fixed; */
+            position:sticky;
+        }
+        #div2{
+            background-color: brown;
+            height:100vh;
+            width:100%;
+            position:sticky;
+        }
+        #div3{
+            background-color: grey;
+            height:100vh;
+            width:100%;
+            /* position:fixed; */
+        }
+    </style>
+</head>
+<body>
+   <!-- <div id="rel">
+    <div id="abs">Absolute</div>
+     <div id="abs1">Absolute1</div>
+   </div> -->
+   <div id="div1">div1</div>
+   <div id="div2">div2</div>
+   <div id="div3">div3</div>
+   </div>
+</body>
+</html>
